@@ -17,3 +17,8 @@ Best markets to target:
 4. Developing countries: Markets with growing energy demands and an interest in adopting clean, decentralized power systems.
 5. Smart cities: Urban areas focused on implementing advanced technologies for energy efficiency, sustainability, and improved quality of life.
 
+Plan before September: 
+1. Demo Plurigrid and get 3-5 pilots prepared for non-profits
+2. Same as above but for 3-5 developing communities
+3. Same as above but for 3-5 Academic institutions or groups
+4. Same as above but for 3-5 off-the-grid communities
