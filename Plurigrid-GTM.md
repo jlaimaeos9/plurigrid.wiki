@@ -18,7 +18,8 @@ Best markets to target:
 5. Smart cities: Urban areas focused on implementing advanced technologies for energy efficiency, sustainability, and improved quality of life.
 
 Plan before September: 
-1. Demo Plurigrid and get 3-5 pilots prepared for non-profits
-2. Same as above but for 3-5 developing communities
-3. Same as above but for 3-5 Academic institutions or groups
-4. Same as above but for 3-5 off-the-grid communities
+Demo Plurigrid and get pilots lined up for:
+1. 3 non-profits
+2. 3 developing communities
+3. 3 Academic institutions or groups
+4. 3 off-the-grid communities
